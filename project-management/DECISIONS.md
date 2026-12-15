@@ -5,3 +5,5 @@ Module 1 paused, not deleted. Module 2 uses separate chapter folder and operatio
 Adopt six-layer method from supplied product review; Math → Code → LLM. Do not copy AI Atlas. Keep Module 1 paused.
 
 V3 uses synthetic embeddings and diagonal transformations for transparent examples; application prompts are self-assessed.
+
+V4 retains existing labs and groups 17 concepts into ten scenes. Completion requires correct scene quiz answers, not scrolling. Attention uses one query, three keys, two features; no causal masking in this introductory example.
