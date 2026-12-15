@@ -5,3 +5,5 @@
 Module 2 v2 source committed 902aadc; review-driven learning journey, Python examples and mastery added.
 
 Module 2 v3 source committed 09ca949; deployment requested after tracking update.
+
+V4 UX specification implemented in source 49c05a8; deployment requested after tracking.
