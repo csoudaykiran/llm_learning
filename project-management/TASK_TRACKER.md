@@ -14,3 +14,6 @@
 
 - [x] Module 2 v2 learning journey, code snippets and conceptual checkpoints
 - [ ] Deepen individual scene narratives, animated operation-specific derivations, numerical/application checkpoints, multi-dimensional vectors and eigen geometry
+
+- [x] v3 initial scene guidance, modes, attention/grid labs and challenges
+- [ ] Verify browser and refine scene-specific animations, true operand movement, advanced derivations and application grading
