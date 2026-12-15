@@ -1,0 +1,2 @@
+# Implementation
+1. Persist curriculum and tracking. 2. Build lesson engine with playback and synchronized numerical steps. 3. Implement 12 lessons and specialized diagrams. 4. Verify math and browser interactions. 5. Deploy and collect feedback. 6. Iterate without discarding verified work.
