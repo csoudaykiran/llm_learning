@@ -11,3 +11,6 @@
 - [ ] Verify browser behavior and mathematical edge cases
 - [ ] Expand dimension builder, transformation geometry, eigen exploration, quizzes and detailed explanations
 - [ ] User educational approval
+
+- [x] Module 2 v2 learning journey, code snippets and conceptual checkpoints
+- [ ] Deepen individual scene narratives, animated operation-specific derivations, numerical/application checkpoints, multi-dimensional vectors and eigen geometry
