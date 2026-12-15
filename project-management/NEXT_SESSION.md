@@ -5,3 +5,5 @@ Current priority: Module 2. Verify live prototype, improve all 17 lessons, add t
 Next: verify v2 browser and Python behavior; deepen per-concept scenes and interactive geometry; retain existing work.
 
 Verify v3 runtime, deepen scene-specific visuals and matrix operand animation; preserve Module 1.
+
+Priority: test v4 runtime and mobile usability, improve validation and resets across original labs, verify math and user feedback. Module 1 remains paused.
