@@ -17,3 +17,7 @@
 
 - [x] v3 initial scene guidance, modes, attention/grid labs and challenges
 - [ ] Verify browser and refine scene-specific animations, true operand movement, advanced derivations and application grading
+
+- [x] Guided scene navigation and full Q/K/V attention pipeline source
+- [ ] Browser test all scene transitions, mobile layouts, input validation, reset behavior and numerical edge cases
+- [ ] Refine per-operation derivations and animated operand transfers
