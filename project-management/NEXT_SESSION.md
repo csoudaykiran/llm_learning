@@ -3,3 +3,5 @@ Read AGENTS.md and tracking files; reconcile actual repository. Implement and te
 Current priority: Module 2. Verify live prototype, improve all 17 lessons, add tests, fix vector scaling/angle edge cases and add knowledge checks. Keep Module 1 intact.
 
 Next: verify v2 browser and Python behavior; deepen per-concept scenes and interactive geometry; retain existing work.
+
+Verify v3 runtime, deepen scene-specific visuals and matrix operand animation; preserve Module 1.
