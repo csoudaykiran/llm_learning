@@ -1,0 +1,2 @@
+# Architecture
+Target: React, TypeScript, Tailwind, SVG animation, accessible responsive controls, math rendering and unit tests. Separate lesson data, mathematical functions, visualization, progress and UI. Each chapter has its own folder. Initial dependency-free review may precede migration; do not label it final.
