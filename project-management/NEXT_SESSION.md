@@ -1,2 +1,3 @@
 # Next session
 Read AGENTS.md and tracking files; reconcile actual repository. Implement and test Module 1 lesson engine and lesson content. Deploy only after verifying source. Record exact commit and URL.
+Current priority: Module 2. Verify live prototype, improve all 17 lessons, add tests, fix vector scaling/angle edge cases and add knowledge checks. Keep Module 1 intact.
