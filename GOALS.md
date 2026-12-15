@@ -1,0 +1,2 @@
+# Goals
+Teach mathematics from beginner to advanced LLM engineering using original animated numerical examples, synchronized explanations, experiments and feedback. Module 1 is the first review milestone.
