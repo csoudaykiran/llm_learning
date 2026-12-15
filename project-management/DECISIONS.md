@@ -1,0 +1,2 @@
+# Decisions
+Use GitHub main as source of truth and Vercel for review. Original visual design; no copied UI or code. Keep credentials outside repository. React/TypeScript target; dependency-free prototype permitted only as explicitly labeled review.
