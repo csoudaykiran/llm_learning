@@ -5,3 +5,5 @@
 Module 2 v2 commit 902aadc: added LLM mission, objectives, sequential navigation, live Python snippets, 17 conceptual checkpoints and local mastery. Browser and Python execution tests pending.
 
 Module 2 v3: commit 09ca949 adds scene prompts, collapsible math, modes, toy attention softmax, diagonal grid animation, numerical and application prompts. Browser testing pending; not final approval.
+
+Module 2 v4 commit 49c05a8: ten-scene navigation, relevant lab visibility, scene quizzes, final assessment and editable complete single-query attention pipeline. Runtime testing pending.
