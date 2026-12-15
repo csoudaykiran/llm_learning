@@ -1,0 +1,2 @@
+# Next session
+Read AGENTS.md and tracking files; reconcile actual repository. Implement and test Module 1 lesson engine and lesson content. Deploy only after verifying source. Record exact commit and URL.
